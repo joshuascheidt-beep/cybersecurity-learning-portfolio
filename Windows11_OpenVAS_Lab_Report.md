@@ -174,3 +174,18 @@ This was a single-host, unauthenticated network assessment using the selected TC
 ## Portfolio summary
 
 Built a VirtualBox lab with Kali Linux and Windows 11, performed an OpenVAS baseline assessment, resolved scanner raw-socket permission failures through log analysis, mitigated a Low-severity TCP timestamp disclosure finding, and validated the change through a completed rescan and report comparison.
+## Lab Screenshots
+
+## Lab Screenshots
+
+### Baseline Scan
+![Completed baseline scan showing severity 2.6 Low](images/openvas-lab/Baseline%20Scan%20Done.png)
+
+### Finding Details
+![TCP timestamps information disclosure finding](images/openvas-lab/Baseline%20Scan%20Details.png)
+
+### Recommended Mitigation
+![OpenVAS recommended Windows mitigation](images/openvas-lab/Baseline%20Scan%20Solution.png)
+
+### Post-Mitigation Results
+![Verification scan showing informational results](images/openvas-lab/Windows11-Post-Mitigation.png)
