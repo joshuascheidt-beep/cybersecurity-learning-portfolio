@@ -90,6 +90,7 @@ Areas of interest include:
 - [Windows and Linux](windows-linux/)
 - [Cryptography](cryptography/)
 - [Security Testing](security-testing/)
+- [Windows 11 Vulnerability Assessment with OpenVAS](Windows11_OpenVAS_Lab_Report.md)
 
 ## Professional Background
 
