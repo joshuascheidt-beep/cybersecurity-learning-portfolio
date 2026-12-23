@@ -80,3 +80,17 @@ I practiced packet capture, firewall logging, narrowly scoped rule creation, and
 This test validated one source-specific ICMPv4 rule on the Public profile. It did not assess TCP or UDP filtering, other sources, or the overall security of either VM.
 
 The test rule remained disabled after verification. Windows Firewall and Public-profile traffic logging remained enabled.
+
+## Supporting Screenshots
+
+### Baseline: Ping Allowed
+![Four ping requests and four replies](firewall-baseline.webp)
+
+### Block Rule Enabled
+![Four ping requests without replies](firewall-blocked.webp)
+
+### Connectivity Restored
+![Four ping requests and four replies after disabling the rule](firewall-restored.webp)
+
+### Firewall Log Verification
+![Disabled test rule and ALLOW, DROP, and restored ALLOW log entries](firewall-log-verification.webp)
