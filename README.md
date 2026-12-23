@@ -91,6 +91,7 @@ Areas of interest include:
 - [Cryptography](cryptography/)
 - [Security Testing](security-testing/)
 - [Windows 11 Vulnerability Assessment with OpenVAS](Windows11_OpenVAS_Lab_Report.md)
+- [Metasploit Activity Investigation — Windows Event Logs](soc-investigations/metasploit-event-log-investigation.md)
 
 ## Professional Background
 
