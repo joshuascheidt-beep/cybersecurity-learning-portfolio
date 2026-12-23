@@ -9,3 +9,9 @@ These records establish application crashes and a possible timing correlation. T
 An important limitation was system identification: the lab interface displayed AttackWindows01, while relevant events recorded TargetWindows04. I preserved that distinction rather than assuming the names represented separate systems.
 
 This investigation strengthened my skills in evidence preservation, event filtering, timestamp comparison, and reporting conclusions without overstating what the evidence proves.
+
+## Supporting Evidence
+
+![Application Error 1000 for install_client(5).exe](metasploit-application-error.png)
+
+Windows recorded this application error on December 15, 2026, at 7:57:30 AM Pacific. The lab interface identifies the selected VM as AttackWindows01, while the event records TargetWindows04 as the computer name.
