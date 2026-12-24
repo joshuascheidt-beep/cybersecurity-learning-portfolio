@@ -19,6 +19,7 @@ These projects document hands-on cybersecurity investigations completed in autho
 | **SOC Investigation — Windows Authentication** | Investigated repeated Windows authentication failures and privileged account activity using PowerShell. Correlated authentication and endpoint telemetry to reconstruct a timeline, analyze post-authentication behavior, and determine whether escalation was warranted. | [View Investigation](soc-investigations/windows-authentication-investigation.md) |
 | Heartbleed (CVE-2014-0160) | Analyzed the OpenSSL TLS heartbeat vulnerability, memory disclosure impact, and defensive remediation | [Heartbleed Lab](security-testing/heartbleed-lab.md) |
 | Windows Firewall Traffic Validation | Compared baseline, blocked, and restored ICMP traffic using Wireshark and Windows Firewall logs; verified a source-specific firewall rule and restored connectivity. | [View Lab](network-analysis/windows-firewall-traffic-validation.md) |
+| Service Discovery and Firewall Validation | Compared local Windows listeners with Nmap and Metasploit TCP checks; correlated Wireshark captures and firewall logs, then verified restored filtering. | [View Lab](network-analysis/service-discovery-firewall-validation.md) |
 
 > **Lab Scope:** These projects were completed in authorized training environments. Findings are based on documented exercises and do not represent professional incident-response engagements or third-party security assessments.
 
