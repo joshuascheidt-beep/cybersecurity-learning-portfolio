@@ -130,3 +130,31 @@ This lab tested four TCP ports between two personal VMs on an isolated training 
 A filtered result alone does not identify the cause. In this lab, matching Windows Firewall DROP entries supported the conclusion that the host firewall blocked the tested traffic.
 
 The temporary allow rule remained disabled after verification. Windows Firewall and traffic logging remained enabled.
+
+## Supporting Screenshots
+
+### Local Listeners and Service Mapping
+
+![Windows TCP listeners, owning processes, and associated services](service-local-listeners.png)
+
+### Baseline: All Four Ports Filtered
+
+![Nmap baseline showing ports 135, 139, 445, and 5040 filtered](service-baseline-nmap.webp)
+
+### Temporary Allow: Port 5040 Open
+
+![Nmap showing port 5040 open while the other tested ports remain filtered](service-allowed-nmap.webp)
+
+![Wireshark showing the TCP handshake on port 5040](service-allowed-wireshark.webp)
+
+### Metasploit Connectivity Comparison
+
+![Metasploit TCP scanner reporting port 5040 open](service-metasploit-result.webp)
+
+![Wireshark showing the Metasploit TCP connection and unanswered attempts to other ports](service-metasploit-wireshark.webp)
+
+### Original Filtering Restored
+
+![Nmap showing all four ports filtered after disabling the temporary allow rule](service-restored-nmap.webp)
+
+![Windows Firewall rule disabled and DROP entries confirming restored filtering](service-restored-firewall-log.png)
